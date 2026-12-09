@@ -1,0 +1,7 @@
+#pragma once
+
+static const char ROOT_CA_PEM[] = R"EOF(
+-----BEGIN CERTIFICATE-----
+<Paste rootCA.pem here>
+-----END CERTIFICATE-----
+)EOF";
